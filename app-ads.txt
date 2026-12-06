@@ -1,1 +1,7 @@
+# Thnorty — Authorized Digital Sellers (app-ads.txt)
+# Shared across all mobile apps published under https://thnorty.github.io/
+
+# Slot Match (Google AdMob)
 google.com, pub-3298576351347067, DIRECT, f08c47fec0942fa0
+
+# Purrveyor (AppLovin MAX & mediated networks — add lines below before live ad serving)
